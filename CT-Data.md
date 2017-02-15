@@ -5,6 +5,9 @@
 * Move toolbar
 
 `gsettings set com.canonical.Unity.Launcher launcher-position Left`
+* Ubuntu version
+
+`lsb_release -a`
 
 ### GitHub
 
