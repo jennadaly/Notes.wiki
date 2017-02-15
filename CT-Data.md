@@ -24,8 +24,10 @@ Processing Steps:
 
 1. Create working directory in local environment (creating origin for git transfers) **Must have no spaces!**
 
-2. Run cookiecutter from this directory to set up datapackage.json file and folder structure for github repo
+2a. Run cookiecutter from this directory to set up datapackage.json file and folder structure for github repo
 `cookiecutter https://github.com/CT-Data-Collaborative/ctdata-dataset-cookiecutter`
+
+2b. In cookiecutter, make sure Project Name has no spaces (this is what creates folder name.) Most entries can be found from existing Yaml sheet, or source website. 
 
 3. Create repo on github (in-this-format)
 
